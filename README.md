@@ -46,4 +46,4 @@ Year, Category, Region or Segment.
 
 ## 👩‍💻 Author
 **Gayatri Choudhary** ([@InsightWithGayatri](https://github.com/InsightWithGayatri))
-[GitHub](https://github.com/InsightWithGayatri) · [LinkedIn](https://linkedin.com/in/gayatri-choudhary16)
+[LinkedIn](https://linkedin.com/in/gayatri-choudhary16)
