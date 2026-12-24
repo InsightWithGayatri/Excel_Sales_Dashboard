@@ -45,5 +45,5 @@ Download the workbook, open it in desktop Excel and filter by
 Year, Category, Region or Segment.
 
 ## 👩‍💻 Author
-**Gayatri Choudhary**, aspiring Data Analyst
-[LinkedIn](https://linkedin.com/in/gayatri-choudhary16)
+**Gayatri Choudhary**
+[GitHub](https://github.com/InsightWithGayatri) · [LinkedIn](https://linkedin.com/in/gayatri-choudhary16)
